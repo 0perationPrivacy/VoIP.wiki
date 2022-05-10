@@ -47,4 +47,3 @@
 
 
 *<p align="center">(All [donations](https://www.OperationPrivacy.com/donate) go towards development, bug fixes, maintenance and hosting costs)</p>*
-
