@@ -43,7 +43,7 @@
     - _(not tested or supported)_
 
 
-## Follow the step-by-step guide on _[inteltechniques.com](https://inteltechniques.com/sms.html)_
+## Follow the step-by-step guide on _[inteltechniques.com](https://inteltechniques.com/voip.suite.html)_
 
 
 *<p align="center">(All [donations](https://www.OperationPrivacy.com/donate) go towards development, bug fixes, maintenance and hosting costs)</p>*
