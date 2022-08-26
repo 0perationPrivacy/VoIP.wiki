@@ -32,7 +32,9 @@
 
 
 ## c. Create an account on Heroku
-Heroku offers a free tier which also integrates seamlessly with a GitHub repo. Every time there's an update to the GitHub code, it auto pushes it to your hosted site.
+_(Heroku has decided to eliminate their free tier option. Render is now the preferred option if you want a free option)_
+
+Heroku <s>offers a free tier which</s> also integrates seamlessly with a GitHub repo. Every time there's an update to the GitHub code, it auto pushes it to your hosted site.
 
 > Enter a credit card 💳 (_use [privacy.com](https://privacy.com/join/JA52H) and pause the card after you enter it in_), you get a total of 1000 hours of uptime a month (one month has a max of 744 hours), otherwise you stay at 550 hours of uptime per month and the app is forced to sleep.
 
