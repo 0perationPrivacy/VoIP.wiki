@@ -80,7 +80,9 @@ _(Heroku has decided to eliminate their free tier option. Render is now the pref
 
 (With this service, you can skip the Heroku steps **c** & **d** altogether as it's an alternative. You can also skip step **b** by not creating your own GitHub account and just clone from the public repo to save time. But it's preferred to have your own copy of the code where you can control the updates and/or custom changes).
 
-1. Go to the website [render.com](https://render.com/) and signup with a burner email.
+1. Go to the website [render.com](https://render.com/) and signup with an email address.
+  > (Note: They disabled burner emails like SimpleLogin and @duck.com right after Heroku shut down their free tier 🙄. You can use custom domains or sign in with Github)
+
 1. Create a new `Web Service`
 1. Enter the url of your forked repo OR the public repo `https://github.com/0perationPrivacy/VoIP`
 1. Configure the options as follows:
