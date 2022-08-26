@@ -66,9 +66,9 @@ Heroku <s>offers a free tier which</s> also integrates seamlessly with a GitHub 
 
 ### d. Deploy to Heroku
 
-(Heroku has decided to eliminate their free tier option. Render is now the preferred option if you want a free option)
+_(Heroku has decided to eliminate their free tier option. Render is now the preferred option if you want a free option)_
 
-### **For Continuous Deployment**: _(preferred)_
+### **For Continuous Deployment**:
 - You will need to [Create A New App](https://dashboard.heroku.com/new-app)
 - Connect your GitHub account under `Deploy`
 - Search/Select your forked repository
