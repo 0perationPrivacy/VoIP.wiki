@@ -55,14 +55,16 @@ Heroku offers a free tier which also integrates seamlessly with a GitHub repo. E
 | Variable | Description|
 |--------- |--------- |
 | `DB`|The mongodb connection string you get from the previous steps. (localhost for self hosted) <br>ex. mongodb+srv://admin:password@xyz-cluster0.qxtle.mongodb.net/|
-| `BASE_URL`| For Heroku, enter the application URL you get OR the custom domain you enable.<br> ex. https://your-app-name.herokuapp.com|
+| `BASE_URL`| For Heroku, enter the application URL you get OR the custom domain you enable.<br> ex. https://your-app-name.herokuapp.com <br>For Render put in the URL you get like https://voipsuite123.onrender.com |
 | `COOKIE_KEY`| Type any random string (around 20-50 random alphanumeric characters is good). This is used to encrypt your browser session.|
-| `PORT`| For Heroku, leave it blank, it will auto assign a random port. For other hosting providers, set it to **`8080`** (the default) or any other port you wish to serve the app on|  
+| `PORT`| For Heroku or Render, leave it blank, it will auto assign a random port. For other hosting providers, set it to **`8080`** (the default) or any other port you wish to serve the app on|  
 |`HTTPS`| default is **false** (for local testing without a certificate). Change it to **true** to force the page to redirect to https. You can also redirect it on your WAF or self hosted web or proxy server|                                
 -----------
 
 
 ### d. Deploy to Heroku
+
+(Heroku has decided to eliminate their free tier option. Render is now the preferred option if you want a free option)
 
 ### **For Continuous Deployment**: _(preferred)_
 - You will need to [Create A New App](https://dashboard.heroku.com/new-app)
@@ -92,9 +94,7 @@ Heroku offers a free tier which also integrates seamlessly with a GitHub repo. E
 
 1. The free service goes to sleep after 15 mins of inactivity and takes up to 30 seconds to wake up when you hit the url. Don't forget to configure [UpTimeRobot](https://github.com/0perationPrivacy/VoIP/wiki/Bonus-Steps) to ping it every 5 seconds to keep it awake. A credit card 💳 is **NOT** required for the free tier and you get enough hours to run the app 24/7 (unlike Heroku).
 
-1. Add a custom domain. Add a CNAME entry in your [dns](https://render.com/docs/configure-cloudflare-dns). Create Redundancy. As an example:
-  - [**voip**.OperationPrivacy.com](https://voip.OperationPrivacy.com)  is hosted on **Heroku**
-  - [**voip2**.OperationPrivacy.com](https://voip2.OperationPrivacy.com) is hosted on **Render** as a backup
+1. Add a custom domain. Add a CNAME entry in your [dns](https://render.com/docs/configure-cloudflare-dns). Create Redundancy with multiple services.
 
 
 
@@ -102,4 +102,4 @@ Heroku offers a free tier which also integrates seamlessly with a GitHub repo. E
 
 Every time there's an update to the application, you will need to go to your forked repository and manually click on `Fetch Upstream` and `Fetch & Merge`. You _Heroku_ or _Deploy_ app will automatically sync with your fork as automatic deploys are set (a.k.a **CI/CD**). If there's no update, your fork will say "_This branch is even with 0perationPrivacy:main_"<br/>
 <br/>
-If you put in the address of the public repo, you do not have to worry about updates. Your code will immediately update when the public repository has an update.
+If you put in the address of the public repository, you do not have to worry about updates. Your code will immediately update when the public repository has an update.
