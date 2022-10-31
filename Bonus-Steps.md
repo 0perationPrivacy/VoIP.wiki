@@ -52,6 +52,10 @@
 > brew tap mongodb/brew
 
 > brew install mongodb-database-tools
+
+### Linux and Windows tools:
+https://www.mongodb.com/docs/database-tools/installation/installation/
+
 - Download entire db on the desktop folder
 > mongodump --uri="mongodb+srv://cluster0.abcd.mongodb.net" -d DataBaseName -u user1 -p password123 -o ~/Desktop/MongoDB-backup
 
