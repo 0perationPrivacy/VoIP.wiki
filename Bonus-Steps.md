@@ -4,7 +4,7 @@
   - [UptimeRobot](https://uptimerobot.com/):
     - +Add New Monitor
     - Monitor Type: HTTP
-    - Mnitoring Interval: 20 mins or less
+    - Mnitoring Interval: 5 mins
     - [x] Check "_Alert Contacts To Notify_" on the right
 ## Web Application Firewall (WAF)
 - Set up a free **Web Application Firewall** (WAF) at CloudFlare by pointing your domain's DNS there
@@ -59,6 +59,33 @@ https://www.mongodb.com/docs/database-tools/installation/installation/
 - Download entire db on the desktop folder
 > mongodump --uri="mongodb+srv://cluster0.abcd.mongodb.net" -d DataBaseName -u user1 -p password123 -o ~/Desktop/MongoDB-backup
 
+If you want to create a bash script and do it with one click, create a file in a backup folder, call it `backup.sh`. Paste the following in the file and save it:
+```
+#!/bin/bash
+# make exexutable
+# chmod u+x backup-dashboard.sh
 
+datetime=`date +"%Y-%m-%d_%H.%M.%S"`
+echo "####### Date:" "${datetime}" "#######"
+########################################################
+
+
+#VoIP Suite Prod
+
+echo "####### Backing Up VoIP Suite Production...#######"
+cd "`dirname -- "$0"`"
+cd VoIP-Backup
+
+mongodump --uri="mongodb+srv://myVoipSuiteUserNameInMongo.someText.mongodb.net" -d DataBaseName -u myMongoBackupUser -p MyMongoDbPassw0rd -o VoIPSuite-MongoDB-Backup-$datetime
+
+echo "####### Backup Script Completed #######!"
+
+```
+Make sure the variables above are your own. Get those from your MongoDB dashboard. Create a new/separate user in mongodb just for backups as this password is stored in a text file on your computer, whereas the other password should only be in the environment variable on the server.
+
+Give the file permissions to execute with a double click (or a terminal command):
+> chmod 755 backup.sh
+
+Take a backup on your hard drive every few weeks executing the backup.sh file. It will create a new folder every time with a data/time stamp in the folder name.
 
 
