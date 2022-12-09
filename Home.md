@@ -1,6 +1,6 @@
 # VoIP/SMS Web Application
 
-**Free** Web Portal, used to send and receive sms's from numbers purchased from Telnyx or Twilio using your own API key.
+Free Self-hosted VoIP server with Web Portal and mobile app, used to send and receive sms's from numbers purchased from Telnyx or Twilio using your own API key.
 
 *Created by and for the privacy minded person*
 
@@ -8,20 +8,16 @@
 
 
 
-
 >For full instructions on a complete anonymous mobile phone strategy, read chapter 2 from [Extreme Privacy 3<sup>rd</sup> Edition.](https://amzn.to/3uAjFK1)
 
 # Features
 
-- User your own phone numbers from Telnyx or Twilio in the portal by inputting your own API keys
+- Use your own phone numbers from Telnyx or Twilio in the portal by inputting your own API keys
 - Send/Receive sms & mms messages
 - Web Browser notifications (Desktop)
+- Native Mobile App notifications
 - Dark/Light mode
 - Unlimited profiles supported (Each profile is tied to one phone number)
-
-> This app is in continuous development. Check out the [Roadmap](https://github.com/0perationPrivacy/voip/projects/1) section for more features being added soon.
-
->For a full video tutorial on **VoIP 101** all the way to setting up this app, please subscribe to the IntelTechniques.net video training series. *(Not affiliated, I don't get any royalties)*
 
 
 
@@ -34,13 +30,13 @@
     
     a. Free db, hosted on [mongodb.com](https://www.mongodb.com/)
     
-    b. Free shared hosting on [Render.com](https://render.com) or [heroku.com](https://heroku.com)
+    b. Free shared hosting on [Render.com](https://render.com) or [heroku.com](https://heroku.com) for $5/m
 
 1. Self Hosted on a Linux machine (VPS)
     - Clone the GitHub repository
     - Create a local MongoDB database
-    - Run the node.js application
-    - _(not tested or supported)_
+    - Run the Node.js application
+    - _(not supported for troubleshooting)_
 
 
 ## Follow the step-by-step guide on _[inteltechniques.com](https://inteltechniques.com/voip.suite.html)_
