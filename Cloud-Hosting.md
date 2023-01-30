@@ -56,11 +56,12 @@ Heroku <s>offers a free tier which</s> also integrates seamlessly with a GitHub 
 
 | Variable | Description|
 |--------- |--------- |
-| `DB`|The mongodb connection string you get from the previous steps. (localhost for self hosted) <br>ex. mongodb+srv://admin:password@xyz-cluster0.qxtle.mongodb.net/|
-| `BASE_URL`| For Heroku, enter the application URL you get OR the custom domain you enable.<br> ex. https://your-app-name.herokuapp.com/ <br>For Render put in the URL you get like https://voipsuite123.onrender.com/ <br> Don't forget to put the leading slash at the end. |
+| `DB`|The mongodb connection string you get from the previous steps. (localhost for self hosted) <br>ex. `mongodb+srv://admin:password@xyz-cluster0.qxtle.mongodb.net/`|
+| `BASE_URL`| For Heroku, enter the application URL you get OR the custom domain you enable.<br> ex. https://your-app-name.herokuapp.com/ <br>For Render put in the URL you get like `https://voipsuite123.onrender.com/` <br> Don't forget to put the leading slash `/` at the end. |
 | `COOKIE_KEY`| Type any random string (around 20-50 random alphanumeric characters is good). This is used to encrypt your browser session. (click the random generate button)|
 | `PORT`| For Heroku or Render, leave it blank, it will auto assign a random port. For other hosting providers, set it to **`8080`** (the default) or any other port you wish to serve the app on|  
-|`HTTPS`| default is **false** (for local testing without a certificate). Change it to **true** to force the page to redirect to https. You can also redirect it on your WAF or self hosted web or proxy server|                                
+|`HTTPS`| default is `false` (for local testing without a certificate). Change it to **true** to force the page to redirect to https. You can also redirect it on your WAF or self hosted web or proxy server|   
+|`NODE_OPTIONS`|`--max_old_space_size=460` (This will set the max memory to be 460MB out of 512MB RAM which is allocated to the free tier and leave some memory for other processes. It will avoid out of memory errors and flush the memory periodically)|                                
 -----------
 
 
