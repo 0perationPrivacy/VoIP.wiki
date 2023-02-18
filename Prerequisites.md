@@ -24,7 +24,7 @@ b. Generate an [API key](https://portal.telnyx.com/#/app/api-keys)
 
 ## b. Create an account on Twilio
 
-Start off with $10 by using [this](https://www.twilio.com/referral/Gdz9r4) referral code: https://www.twilio.com/referral/Gdz9r4
+https://www.twilio.com/ (referral program discontinued)
 
 For a detailed process, refer to the book: [Extreme Privacy 3<sup>rd</sup> Edition](https://amzn.to/3uAjFK1) page 50.
 
