@@ -47,7 +47,7 @@
 
 
 ## Backup Mongodb locally
-### Mac Instructions
+### Mac/Linux Instructions
 - Install mongodb cli commands on Mac
 > brew tap mongodb/brew
 
@@ -87,5 +87,15 @@ Give the file permissions to execute with a double click (or a terminal command)
 > chmod 755 backup.sh
 
 Take a backup on your hard drive every few weeks executing the backup.sh file. It will create a new folder every time with a data/time stamp in the folder name.
+
+
+## Restore Mongodb
+
+The following script will restore a mongodb locally running on a linux machine from an archive.
+```
+### decide which date to restore from and input that date from the folder name here: 
+datetime=2023-04-14_23.40.14
+mongorestore --uri mongodb+srv://restoreuser:password@cluster0.abcd.mongodb.net/ --drop --gzip --archive=/VoIP-Backup/VoIPSuite-MongoDB-Backup-${datetime}.archive
+```
 
 
