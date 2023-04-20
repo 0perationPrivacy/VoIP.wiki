@@ -95,7 +95,7 @@ The following script will restore a mongodb locally running on a linux machine f
 ```
 ### decide which date to restore from and input that date from the folder name here: 
 datetime=2023-04-14_23.40.14
-mongorestore --uri mongodb+srv://restoreuser:password@cluster0.abcd.mongodb.net/ --drop --gzip --archive=/VoIP-Backup/VoIPSuite-MongoDB-Backup-${datetime}.archive
+mongorestore --uri="mongodb+srv://restoreuser:password@cluster0.abcd.mongodb.net" --drop --gzip --archive=/VoIP-Backup/VoIPSuite-MongoDB-Backup-${datetime}.archive
 ```
 
 
