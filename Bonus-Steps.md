@@ -63,7 +63,7 @@ If you want to create a bash script and do it with one click, create a file in a
 ```
 #!/bin/bash
 # make exexutable
-# chmod u+x backup-dashboard.sh
+# chmod u+x backup.sh
 
 datetime=`date +"%Y-%m-%d_%H.%M.%S"`
 echo "####### Date:" "${datetime}" "#######"
@@ -76,7 +76,7 @@ echo "####### Backing Up VoIP Suite Production...#######"
 cd "`dirname -- "$0"`"
 cd VoIP-Backup
 
-mongodump --uri="mongodb+srv://myVoipSuiteUserNameInMongo.someText.mongodb.net" -d DataBaseName -u myMongoBackupUser -p MyMongoDbPassw0rd -o VoIPSuite-MongoDB-Backup-$datetime
+mongodump --uri="mongodb+srv://myVoipSuiteUserNameInMongo.someText.mongodb.net" -d DataBaseName -u myMongoBackupUser -p MyMongoDbPassw0rd --gzip --archive=VoIPSuite-MongoDB-Backup-$datetime
 
 echo "####### Backup Script Completed #######!"
 
