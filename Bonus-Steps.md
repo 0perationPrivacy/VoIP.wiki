@@ -1,7 +1,7 @@
 
 ## For Cloud Hosting
 - Monitor Uptime/Downtime on your app so it keeps it awake on the Heroku instance. _(otherwise it goes to sleep with 30 mins of inactivity on the free tier. It wakes up with a ~10 sec delay once you visit the website again)_
-  - [UptimeRobot](https://uptimerobot.com/):
+  - [UptimeRobot](https://uptimerobot.com/?rid=2aee8f51cd464b):
     - +Add New Monitor
     - Monitor Type: HTTP
     - Mnitoring Interval: 5 mins
