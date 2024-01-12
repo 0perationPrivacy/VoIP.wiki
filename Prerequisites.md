@@ -4,7 +4,7 @@
 https://refer.telnyx.com/0nx0o
 
 > Note:
-Telnyx doesn't allow gmail, yahoo or hotmail emails. Use a custom domain or an alias from [SimpleLogin.io](https://simplelogin.io?slref=gqvmibmvztdtnfr) or mail.com
+Telnyx doesn't allow gmail, yahoo, hotmail, duck.com or any known burner emails. Use a custom domain or an alias from [SimpleLogin.fr](https://simplelogin.io?slref=gqvmibmvztdtnfr) or mail.com. Also disable your VPN as your account will get banned immediately. Instead use your phone's LTE to tether and get a temporary cell IP.
 
 -   [Search](https://portal.telnyx.com/#/app/numbers/buy-numbers) and buy a phone number for $1 (or $2) per month
 
